@@ -1,0 +1,25 @@
+{
+    "posts": [
+        {
+            "id" : 1,
+            "postProfile" :" Java Developer", 
+            "postDesc" : "Java dev having experience using springboot and rest api",
+            "techStack" : [
+                "Java", 
+                "Js" , 
+                "Ts"
+            ]
+        }, 
+        {
+            "id" : 2,
+            "postProfile" :" Java Developer", 
+            "postDesc" : "Java dev having experience using springboot and rest api",
+            "techStack" : [
+                "Java", 
+                "Js" , 
+                "Ts"
+            ]
+        }
+
+    ]
+}
